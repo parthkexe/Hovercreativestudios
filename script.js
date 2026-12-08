@@ -1,5 +1,33 @@
 document.addEventListener("DOMContentLoaded", () => {
 
+    /* Consistent custom controls for all three reels */
+    document.querySelectorAll(".reel-frame").forEach((frame) => {
+        const video = frame.querySelector("video");
+        const button = frame.querySelector(".reel-toggle");
+        const playIcon = button?.querySelector(".reel-toggle-play");
+        const pauseIcon = button?.querySelector(".reel-toggle-pause");
+        if (!video || !button) return;
+
+        const syncState = () => {
+            const playing = !video.paused && !video.ended;
+            frame.classList.toggle("is-playing", playing);
+            button.setAttribute("aria-label", `${playing ? "Pause" : "Play"} ${frame.querySelector(".media-number span")?.textContent || "video"}`);
+            if (playIcon) playIcon.hidden = playing;
+            if (pauseIcon) pauseIcon.hidden = !playing;
+        };
+
+        button.addEventListener("click", () => {
+            if (video.paused || video.ended) {
+                video.play().catch(() => syncState());
+            } else {
+                video.pause();
+            }
+        });
+        video.addEventListener("play", syncState);
+        video.addEventListener("pause", syncState);
+        video.addEventListener("ended", syncState);
+        syncState();
+    });
     /*
     ================================================
     SMOOTH SCROLL
