@@ -1198,6 +1198,8 @@ h1, h2, h3, .hero-visual-note strong { font-family: "Times New Roman"; }
 /* Analytics screenshots remain at their supplied proportions. */
 .proof-grid { grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; }
 .proof-image img { display: block; width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
+.proof-card-wide { grid-column: 1 / -1; }
+.proof-card-wide .proof-image img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
 
 @media (max-width: 900px) {
     .hero-main { grid-template-columns: minmax(0,1fr) minmax(280px,.8fr); gap: 28px; }
