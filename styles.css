@@ -1477,3 +1477,69 @@ body::before {
     .hero-main h1 .hero-serif { font-size: .82em; }
 }
 
+
+/* HOVER reference theme: saturated indigo, warm yellow, and visible film grain. */
+:root{--black:#24108f;--black-soft:#2c16a4;--surface:rgba(25,9,112,.48);--white:#fffdfb;--purple:#ffe342;--purple-dark:#ffe342;--line:rgba(255,255,255,.28);--line-purple:rgba(255,227,66,.62);--yellow:#ffe342;--ink:#17104a}
+html,body{min-height:100%;background-color:#2812b7;background-image:radial-gradient(ellipse at 72% 24%,rgba(83,55,231,.9),transparent 46%),radial-gradient(ellipse at 12% 82%,rgba(37,9,151,.86),transparent 54%),linear-gradient(125deg,#321ac5 0%,#2810b7 48%,#210b9a 100%);color:var(--white)}
+body::before{content:"";position:fixed;z-index:20;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.72'/%3E%3C/svg%3E");background-size:180px 180px;opacity:.5;mix-blend-mode:soft-light}
+::selection{color:#211078;background:var(--yellow)}
+.hero,.contact-section{background:transparent}
+.hero::before,.hero::after{opacity:.12}
+.hero::after{background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.12) 56%,transparent 80%)}
+.hero-noise{background:radial-gradient(ellipse at 76% 66%,rgba(146,127,255,.18),transparent 42%)}
+.hero-top{border-bottom-color:rgba(255,255,255,.3)}
+.hero-brand,.footer-brand,.hero-main h1,.large-heading,.brands-header h2,.services-header h2,.proof-header h2{color:var(--white)}
+.hero-brand::before{border-color:rgba(255,255,255,.66)}
+.hero-nav a,.hero-nav a:last-child{color:rgba(255,255,255,.88)}
+.hero-nav a:hover,.footer-nav a:hover,.footer-contact a:hover{color:var(--yellow)}
+.hero-nav a:last-child{border-color:rgba(255,255,255,.56)}
+.hero-nav a::after,.hero-eyebrow span,.hero-credentials i{background:var(--yellow)}
+.hero-main .hero-eyebrow,.section-kicker,.showcase-label{color:rgba(255,255,255,.78)}
+.hero-main h1 .hero-brunson{color:var(--white);font-size:clamp(42px,5.6vw,82px);line-height:.82;letter-spacing:.045em;white-space:normal}
+.hero-main h1 .hero-serif{color:var(--white);font-size:.78em;line-height:.98;letter-spacing:-.055em}
+.hero-main h1 .hero-serif em{color:var(--yellow);font-weight:400}
+.hero-description,.section-heading-row>p,.brands-header p,.services-header p,.proof-header p,.brand-copy p,.service-main p,.contact-content p{color:rgba(255,255,255,.9)}
+.hero-button{border-color:var(--yellow);background:var(--yellow);color:#211078;box-shadow:none}
+.hero-button:hover{border-color:#fff18a;background:#fff18a;color:#211078}
+.hero-button span{width:42px;height:42px;margin-right:-12px;border-radius:0;background:transparent;color:transparent;font-size:0}
+.hero-button span::after{content:"";display:block;width:0;height:0;border-left:17px solid transparent;border-right:17px solid transparent;border-top:26px solid #17104a}
+.hero-text-link{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;min-height:58px;padding:8px 18px 8px 24px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:#211078;color:var(--yellow)}
+.hero-text-link span{display:grid;place-items:center;width:40px;height:40px;border-radius:0;background:transparent;color:transparent;font-size:0}
+.hero-text-link span::after{content:"";display:block;width:0;height:0;border-left:17px solid transparent;border-right:17px solid transparent;border-bottom:26px solid #fff}
+.hero-visual{min-height:clamp(380px,40vw,540px)}
+.hero-visual-main,.hero-visual-secondary{box-shadow:0 22px 55px rgba(13,3,76,.4)}
+.hero-visual-secondary{border-color:#2812b7}
+.hero-visual-note,.hero-visual-index{display:none}
+.hero-bottom,.hero-credentials{color:rgba(255,255,255,.78)}
+.hero-line{background:linear-gradient(90deg,rgba(255,255,255,.14),rgba(255,227,66,.8))}
+.section-divider{background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent)}
+.large-heading span,.brands-header h2 span,.services-header h2 span,.proof-header h2 span,.contact-content h2 span{color:var(--yellow)}
+.reel-frame,.campaign-frame,.proof-card{background:rgba(24,8,102,.62);border-color:rgba(255,255,255,.3);box-shadow:0 16px 40px rgba(12,3,68,.24)}
+.reel-frame:hover,.campaign-frame:hover,.proof-card:hover{border-color:var(--yellow)}
+.reel-toggle{background:rgba(255,227,66,.95);color:#211078}
+.reel-toggle:hover{background:#fff18a;color:#211078}
+.brands-grid,.brand-item,.services-list,.service-card{border-color:rgba(255,255,255,.26)}
+.brand-item:hover{background:rgba(255,255,255,.08)}
+.brand-number,.footer-bottom{color:rgba(255,255,255,.7)}
+.brand-item strong,.proof-info h3,.campaign-project-heading h3{color:var(--white)}
+.brand-item:hover strong,.brand-item:hover .brand-arrow,.brand-arrow,.brand-website,.service-number,.proof-info>span,.footer-label{color:var(--yellow)}
+.service-card:hover,.service-card.active,.service-card-highlight{background:linear-gradient(90deg,rgba(255,255,255,.1),transparent 78%)}
+.service-plus{border-color:rgba(255,227,66,.75);background:#211078;color:var(--yellow)}
+.service-plus:hover,.service-card.active .service-plus{background:var(--yellow);color:#211078}
+.proof-info small,.proof-note,.campaign-project-heading p,.campaign-project-images figcaption{color:rgba(255,255,255,.74)}
+.campaign-project{border-top-color:rgba(255,255,255,.28)}
+.campaign-project-images img{background:rgba(19,6,86,.55)}
+.contact-glow{background:radial-gradient(circle,rgba(141,119,255,.25),transparent 70%)}
+.contact-content h2{color:var(--white)}
+.contact-button{border-color:rgba(255,255,255,.52);background:rgba(30,12,117,.44)}
+.contact-button span{color:rgba(255,255,255,.72)}
+.contact-button:hover,.social-links a:hover{border-color:var(--yellow);background:var(--yellow);color:#211078}
+.contact-button:hover span{color:rgba(33,16,120,.75)}
+.social-links a{border-color:rgba(255,255,255,.38);color:var(--white)}
+.site-footer{border-top-color:rgba(255,255,255,.32);background:transparent}
+.footer-brand-block p,.footer-nav a,.footer-contact a,.footer-bottom a,.footer-bottom span:first-child{color:rgba(255,255,255,.82)}
+.footer-nav a:hover,.footer-contact a:hover,.footer-bottom a:hover{color:var(--yellow)}
+.footer-bottom{border-top-color:rgba(255,255,255,.26)}
+.brand-arrow,.service-arrow{display:inline-block;width:15px;height:15px;color:transparent;font-size:0;vertical-align:middle}
+.brand-arrow::after,.service-arrow::after{content:"";display:block;width:100%;height:100%;background:var(--yellow);clip-path:polygon(50% 0,100% 100%,0 100%);transform:rotate(45deg) scale(.78)}
+@media(max-width:600px){.hero-main h1 .hero-brunson{font-size:clamp(36px,10vw,52px);white-space:normal}.hero-main h1 .hero-serif{font-size:.78em}.hero-text-link{gap:12px;padding-left:18px}}
