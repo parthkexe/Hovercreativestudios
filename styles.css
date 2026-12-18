@@ -1594,3 +1594,9 @@ body::before{background-size:128px 128px;opacity:.5;mix-blend-mode:overlay}
 .hero-button .link-pointer{width:31px;height:34px;margin-right:-8px}
 .hero-text-link .link-pointer{width:28px;height:32px}.hero-text-link .link-pointer img{width:19px}
 }
+/* Mobile headline should own the full line width; keep one cursor sprite while scrolling. */
+@media(max-width:600px){
+.hero-main h1{width:100%;font-size:clamp(66px,21.2vw,94px);line-height:.84;letter-spacing:-.035em}
+.hero-main h1 .hero-brunson{display:block;width:100%;max-width:none;font-size:clamp(66px,21.2vw,94px);line-height:.8;letter-spacing:.035em;white-space:nowrap}
+.hero-main h1 .hero-serif{display:block;width:100%;margin-top:10px;font-size:clamp(40px,11.5vw,50px);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+}
