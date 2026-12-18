@@ -108,8 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
         { x: .035, y: .64 }, { x: .82, y: .2 }, { x: .7, y: .76 },
         { x: .14, y: .24 }, { x: .88, y: .56 }, { x: .38, y: .83 }
     ];
-    const whiteCursor = "Assets/Icons/y2k-cursor-white.png";
-    const blackCursor = "Assets/Icons/y2k-cursor-black.png";
+    const y2kCursor = "Assets/Icons/y2k-cursor-white.png";
     let frame = 0;
     const moveCursor = () => {
         const scrollable = document.documentElement.scrollHeight - window.innerHeight;
@@ -121,9 +120,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const left = Math.max(8, Math.min(window.innerWidth - 36, x * window.innerWidth));
         const top = Math.max(12, Math.min(window.innerHeight - 48, y * window.innerHeight));
         cursor.style.transform = `translate3d(${left}px,${top}px,0) rotate(${(blend - .5) * 18}deg)`;
-        const dark = Math.floor(progress * 5) % 2 === 1;
-        sprite.src = dark ? blackCursor : whiteCursor;
-        cursor.classList.toggle("is-dark", dark);
+        if (!sprite.src.endsWith(y2kCursor)) sprite.src = y2kCursor;
         frame = 0;
     };
     const requestMove = () => { if (!frame) frame = window.requestAnimationFrame(moveCursor); };
