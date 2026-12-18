@@ -1575,3 +1575,22 @@ body::before{background-size:128px 128px;opacity:.5;mix-blend-mode:overlay}
 .brands-header h2{font-size:clamp(34px,9.4vw,43px);line-height:1.05;white-space:normal}.brands-header p{font-size:15px;line-height:1.55}
 .cursor-artwork>img{border-radius:12px}.campaign-pointer{width:26px}.scroll-cursor{width:23px}
 }
+/* Use the supplied black Y2K pointer as the site's directional arrow. */
+.hero-button span::after,.hero-text-link span::after,.brand-arrow::after,.service-arrow::after{content:none;display:none}
+.link-pointer{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;width:36px;height:40px;margin-right:-8px;background:transparent}
+.link-pointer img{display:block;width:24px;height:auto}
+.hero-button .link-pointer{width:36px;height:40px;margin-right:-8px}
+.hero-text-link .link-pointer{width:34px;height:38px;margin:0}
+.hero-text-link .link-pointer img{width:22px}
+.brand-arrow,.service-arrow{display:inline-flex;align-items:center;justify-content:flex-end;width:22px;height:auto;color:transparent;font-size:0;vertical-align:middle}
+.brand-arrow img,.service-arrow img{display:block;width:17px;height:auto}
+.brand-item:hover .brand-arrow,.service-card:hover .service-arrow,.service-card.active .service-arrow{transform:translate(3px,-3px)}
+.inline-pointer-arrow{display:inline-block;width:13px;height:auto;margin-left:5px;vertical-align:-3px}
+.footer-bottom a .inline-pointer-arrow{width:15px}
+@media(max-width:600px){
+.hero-main h1 .hero-brunson{font-size:clamp(54px,14.5vw,70px)}
+.hero-main h1 .hero-serif{font-size:clamp(40px,10.8vw,50px)}
+.link-pointer{width:31px;height:34px}.link-pointer img{width:20px}
+.hero-button .link-pointer{width:31px;height:34px;margin-right:-8px}
+.hero-text-link .link-pointer{width:28px;height:32px}.hero-text-link .link-pointer img{width:19px}
+}
