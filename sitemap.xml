@@ -20,4 +20,21 @@
 
     </url>
 
+    <url>
+
+        <loc>
+            https://hovercreativestudio.com/creators
+        </loc>
+
+        <changefreq>
+            monthly
+        </changefreq>
+
+        <priority>
+            0.8
+        </priority>
+
+    </url>
+
 </urlset>
+
