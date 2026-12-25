@@ -58,8 +58,9 @@
 .process-step > span { color: var(--yellow); font-size: 16px; font-weight: 600; }
 .process-step h3 { margin: 0; color: var(--white); font-size: 27px; font-weight: 500; }
 .process-step p { margin: 6px 0 0; color: rgba(255,255,255,.78); font-size: 15px; line-height: 1.55; }
-.meetup-photo-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; margin-top: 32px; }
-.meetup-photo-placeholder { display: flex; min-height: 210px; flex-direction: column; align-items: center; justify-content: center; gap: 9px; border: 1px dashed rgba(255,255,255,.34); border-radius: 10px; background: rgba(255,255,255,.04); color: rgba(255,255,255,.74); text-align: center; }
+.meetup-photo-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; gap: 14px; margin-top: 32px; }
+.meetup-photo { min-width: 0; margin: 0; overflow: hidden; border: 1px solid rgba(255,255,255,.2); border-radius: 10px; background: rgba(255,255,255,.04); }
+.meetup-photo img { display: block; width: 100%; height: auto; }
 .creator-join-section { padding: clamp(68px,8vw,110px) 0; background: var(--yellow); color: var(--creator-ink); }
 .creator-join-inner { max-width: 1100px; }
 .creator-join-section .creator-section-kicker,.creator-join-section .creator-section-kicker span { color: var(--creator-ink); }
@@ -83,7 +84,7 @@
     .creator-hero-copy h1 { font-size: clamp(56px,10vw,88px); }
     .creator-split-heading { grid-template-columns: 1fr; gap: 18px; }
     .niche-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
-    .meetup-photo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .meetup-photo-grid { gap: 10px; }
 }
 @media (max-width: 600px) {
     .creator-hero,.creator-hero-container { min-height: 0; }
@@ -121,10 +122,7 @@
     .process-step,.process-step + .process-step { gap: 16px; padding: 18px 0; border-left: 0; border-bottom: 1px solid rgba(255,255,255,.2); }
     .process-step h3 { font-size: 24px; }
     .process-step p { font-size: 14px; }
-    .meetup-photo-grid { gap: 8px; margin-top: 22px; }
-    .meetup-photo-placeholder { min-height: 150px; padding: 12px; }
-    .meetup-photo-placeholder span { font-size: 9px; }
-    .meetup-photo-placeholder small { font-size: 10px; }
+    .meetup-photo-grid { grid-template-columns: 1fr; gap: 10px; margin-top: 22px; }
     .creator-join-section { padding: 58px 0; }
     .creator-join-section p:not(.creator-section-kicker) { margin: 15px 0 22px; font-size: 16px; }
     .creator-contact-heading { margin-top: 22px; }
