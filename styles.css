@@ -1479,9 +1479,9 @@ body::before {
 
 /* HOVER reference theme: saturated indigo, warm yellow, and visible film grain. */
 :root {
-    --black: #24108f;
-    --black-soft: #2c16a4;
-    --surface: rgba(25, 9, 112, .48);
+    --black: #06070c;
+    --black-soft: #0c101b;
+    --surface: rgba(12, 16, 30, .68);
     --white: #fffdfb;
     --purple: #ffe342;
     --purple-dark: #ffe342;
@@ -1492,8 +1492,8 @@ body::before {
 }
 html, body {
     min-height: 100%;
-    background-color: #2812b7;
-    background-image: radial-gradient(ellipse at 72% 24%, rgba(83,55,231,.9), transparent 46%), radial-gradient(ellipse at 12% 82%, rgba(37,9,151,.86), transparent 54%), linear-gradient(125deg,#321ac5 0%,#2810b7 48%,#210b9a 100%);
+    background-color: #06070c;
+    background-image: radial-gradient(ellipse at 76% 18%, rgba(42,65,143,.34), transparent 42%), radial-gradient(ellipse at 15% 78%, rgba(27,42,99,.24), transparent 48%), linear-gradient(125deg,#0c1120 0%,#080a12 52%,#05060b 100%);
     color: var(--white);
 }
 body::before {
@@ -1511,7 +1511,7 @@ body::before {
 .hero, .contact-section { background: transparent; }
 .hero::before, .hero::after { opacity: .12; }
 .hero::after { background: linear-gradient(115deg,transparent 20%,rgba(255,255,255,.12) 56%,transparent 80%); }
-.hero-noise { background: radial-gradient(ellipse at 76% 66%,rgba(146,127,255,.18),transparent 42%); }
+.hero-noise { background: radial-gradient(ellipse at 76% 66%,rgba(77,107,180,.1),transparent 42%); }
 .hero-top { border-bottom-color: rgba(255,255,255,.3); }
 .hero-brand,.footer-brand,.hero-main h1,.large-heading,.brands-header h2,.services-header h2,.proof-header h2 { color: var(--white); }
 .hero-brand::before { border-color: rgba(255,255,255,.66); }
@@ -1549,7 +1549,7 @@ body::before {
 .hero-text-link span::after { content: ""; display: block; width: 0; height: 0; border-left: 17px solid transparent; border-right: 17px solid transparent; border-bottom: 26px solid #fff; }
 .hero-visual { min-height: clamp(380px,40vw,540px); }
 .hero-visual-main,.hero-visual-secondary { box-shadow: 0 22px 55px rgba(13,3,76,.4); }
-.hero-visual-secondary { border-color: #2812b7; }
+.hero-visual-secondary { border-color: rgba(255,255,255,.2); }
 .hero-visual-note,.hero-visual-index { display: none; }
 .hero-bottom,.hero-credentials { color: rgba(255,255,255,.78); }
 .hero-line { background: linear-gradient(90deg,rgba(255,255,255,.14),rgba(255,227,66,.8)); }
@@ -1570,7 +1570,7 @@ body::before {
 .proof-info small,.proof-note,.campaign-project-heading p,.campaign-project-images figcaption { color: rgba(255,255,255,.74); }
 .campaign-project { border-top-color: rgba(255,255,255,.28); }
 .campaign-project-images img { background: rgba(19,6,86,.55); }
-.contact-glow { background: radial-gradient(circle,rgba(141,119,255,.25),transparent 70%); }
+.contact-glow { background: radial-gradient(circle,rgba(57,82,145,.14),transparent 70%); }
 .contact-content h2 { color: var(--white); }
 .contact-button { border-color: rgba(255,255,255,.52); background: rgba(30,12,117,.44); }
 .contact-button span { color: rgba(255,255,255,.72); }
@@ -1733,7 +1733,7 @@ body::before {
     padding: clamp(18px,2.6vw,30px) clamp(20px,3vw,36px);
     border: 1px solid rgba(255,255,255,.28);
     border-radius: 12px;
-    background: linear-gradient(110deg,rgba(51,25,193,.88),rgba(33,11,154,.94));
+    background: linear-gradient(110deg,rgba(19,28,56,.96),rgba(8,10,18,.98));
 }
 .creator-network-banner-copy { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .creator-network-banner-copy > span { color: var(--yellow); font-size: 10px; font-weight: 700; letter-spacing: .16em; }
